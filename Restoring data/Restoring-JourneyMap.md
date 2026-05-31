@@ -1,3 +1,10 @@
+> [!WARNING]
+> Since 1.21, there is **Import/Export** button in the JourneyMap settings.
+>
+> Use it to export your old waypoints and import them into the new world.
+>
+> This guide is obsolete. If you stumble upon this issue and have time to update the wiki, please open an [issue](https://github.com/turikhay/MapModCompanion/issues).
+
 Restoring your old JourneyMap waypoints may be difficult depending on your luck and your skills.
 
 JourneyMap developer is aware of this limitation and plans to bring an easy way to restore the existing data. But it's not there yet. That's why we need to do everything manually.
